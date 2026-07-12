@@ -1,16 +1,93 @@
-# React + Vite
+# Personal Professional Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website built using React.js to showcase my skills, projects, education, internships, certifications, and professional profile.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Live Portfolio:  
+https://personal-portfolio-kailashini13.vercel.app/
 
-## React Compiler
+## About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Hi, I'm Kailashini M, an Information Technology student and aspiring Full Stack Developer.
 
-## Expanding the ESLint configuration
+I am interested in web development, Python, React.js, Flask, and Artificial Intelligence. I enjoy developing practical applications and continuously improving my technical skills.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- Modern and responsive user interface
+- Interactive portfolio sections
+- About Me section
+- Technical Skills showcase
+- Education details
+- Internship and experience section
+- Project showcase
+- Professional certifications
+- Resume download feature
+- Contact form with EmailJS integration
+- Email notifications
+- GitHub and LinkedIn integration
+- SEO-friendly structure
+- Sitemap and robots.txt
+- Responsive design for multiple devices
+
+## Technologies Used
+
+### Frontend
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Icons
+- Vite
+
+### Services
+
+- EmailJS
+- Vercel
+
+### Version Control
+
+- Git
+- GitHub
+
+## Project Structure
+
+Personal-Portfolio/
+│
+├── public/
+│   ├── Profile.jpeg
+│   ├── resume.pdf
+│   ├── robots.txt
+│   └── sitemap.xml
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── Navbar/
+│   │   ├── Hero/
+│   │   ├── About/
+│   │   ├── Skills/
+│   │   ├── Education/
+│   │   ├── Experience/
+│   │   ├── Projects/
+│   │   ├── Certificates/
+│   │   ├── Contact/
+│   │   └── Footer/
+│   │
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── README.md
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Kailashini/Personal-Portfolio.git
