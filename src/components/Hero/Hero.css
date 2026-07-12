@@ -1,0 +1,146 @@
+.hero {
+  min-height: 100vh;
+  padding: 120px 10% 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h3 {
+  font-size: 24px;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.hero-left h1 {
+  font-size: 60px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.typing {
+  display: block;
+  font-size: 28px;
+  color: #3b82f6;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.hero-left p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #cbd5e1;
+  max-width: 600px;
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.primary:hover {
+  background: #2563eb;
+  transform: translateY(-3px);
+}
+
+.secondary {
+  border: 2px solid #3b82f6;
+  color: #3b82f6;
+}
+
+.secondary:hover {
+  background: #3b82f6;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.social-icons a {
+  width: 48px;
+  height: 48px;
+  background: #1e293b;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #3b82f6;
+  transform: translateY(-5px);
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 370px;
+  height: 370px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #3b82f6;
+  box-shadow: 0 0 40px rgba(59, 130, 246, 0.5);
+}
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 140px;
+  }
+
+  .hero-left p {
+    margin: 0 auto 30px;
+  }
+
+  .hero-buttons,
+  .social-icons {
+    justify-content: center;
+  }
+
+  .hero-left h1 {
+    font-size: 45px;
+  }
+
+  .typing {
+    font-size: 22px;
+  }
+
+  .hero-right img {
+    width: 280px;
+    height: 280px;
+  }
+}

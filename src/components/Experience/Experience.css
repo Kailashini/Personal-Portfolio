@@ -1,0 +1,60 @@
+.experience{
+    background:#0f172a;
+}
+
+.experience-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.experience-card{
+
+    background:#1e293b;
+    padding:30px;
+    border-radius:18px;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.experience-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(59,130,246,.25);
+
+}
+
+.experience-year{
+
+    display:inline-block;
+    background:#3b82f6;
+    padding:8px 18px;
+    border-radius:25px;
+    margin-bottom:18px;
+    font-size:14px;
+
+}
+
+.experience-card h3{
+
+    font-size:24px;
+    margin-bottom:10px;
+
+}
+
+.experience-card h4{
+
+    color:#60a5fa;
+    margin-bottom:15px;
+
+}
+
+.experience-card p{
+
+    color:#cbd5e1;
+    line-height:1.8;
+
+}
